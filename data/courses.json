@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Introduction à JavaScript",
+    "description": "Apprenez les bases de JavaScript, le langage de programmation le plus populaire pour le développement web. Ce cours couvre les variables, les fonctions, les boucles, et bien plus encore.",
+    "instructor": "Marie Dupont",
+    "duration": "10 heures",
+    "level": "Débutant"
+  },
+  {
+    "title": "React.js - De Zéro à Héros",
+    "description": "Maîtrisez React.js et créez des applications web modernes et performantes. Apprenez les hooks, le state management, et les meilleures pratiques.",
+    "instructor": "Pierre Martin",
+    "duration": "20 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "Node.js et Express",
+    "description": "Développez des applications backend robustes avec Node.js et Express. Apprenez à créer des API REST, gérer les bases de données et sécuriser vos applications.",
+    "instructor": "Sophie Bernard",
+    "duration": "15 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "MongoDB pour Débutants",
+    "description": "Découvrez MongoDB, la base de données NoSQL la plus populaire. Apprenez à modéliser vos données, effectuer des requêtes et optimiser les performances.",
+    "instructor": "Jean Dubois",
+    "duration": "8 heures",
+    "level": "Débutant"
+  },
+  {
+    "title": "CSS Avancé et Animations",
+    "description": "Maîtrisez CSS Grid, Flexbox et créez des animations fluides. Apprenez à concevoir des interfaces modernes et responsives.",
+    "instructor": "Claire Petit",
+    "duration": "12 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "Python pour la Data Science",
+    "description": "Utilisez Python pour analyser des données avec Pandas, NumPy et Matplotlib. Parfait pour les débutants en data science.",
+    "instructor": "Ahmed Mansour",
+    "duration": "18 heures",
+    "level": "Débutant"
+  },
+  {
+    "title": "TypeScript Moderne",
+    "description": "Apprenez TypeScript et améliorez la qualité de votre code JavaScript. Types, interfaces, génériques et plus encore.",
+    "instructor": "Lucas Moreau",
+    "duration": "10 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "Vue.js 3 - Guide Complet",
+    "description": "Créez des applications web interactives avec Vue.js 3. Composition API, Vuex, Vue Router et meilleures pratiques.",
+    "instructor": "Emma Lambert",
+    "duration": "16 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "Git et GitHub pour Développeurs",
+    "description": "Maîtrisez le contrôle de version avec Git et collaborez efficacement sur GitHub. Branches, merge, rebase et workflows.",
+    "instructor": "Thomas Rousseau",
+    "duration": "6 heures",
+    "level": "Débutant"
+  },
+  {
+    "title": "Docker et Kubernetes",
+    "description": "Apprenez à conteneuriser vos applications avec Docker et orchestrez-les avec Kubernetes. DevOps moderne.",
+    "instructor": "Nadia Benali",
+    "duration": "22 heures",
+    "level": "Avancé"
+  },
+  {
+    "title": "Architecture Microservices",
+    "description": "Concevez et développez des systèmes distribués avec l'architecture microservices. Patterns, communication et scalabilité.",
+    "instructor": "Marc Leroy",
+    "duration": "25 heures",
+    "level": "Avancé"
+  },
+  {
+    "title": "GraphQL - API Moderne",
+    "description": "Créez des API flexibles et performantes avec GraphQL. Queries, mutations, subscriptions et Apollo.",
+    "instructor": "Sarah Cohen",
+    "duration": "12 heures",
+    "level": "Intermédiaire"
+  },
+  {
+    "title": "Sécurité Web",
+    "description": "Protégez vos applications web contre les vulnérabilités courantes. OWASP Top 10, authentification, autorisation.",
+    "instructor": "David Girard",
+    "duration": "14 heures",
+    "level": "Avancé"
+  },
+  {
+    "title": "Machine Learning avec TensorFlow",
+    "description": "Construisez des modèles d'apprentissage automatique avec TensorFlow. Réseaux de neurones, deep learning.",
+    "instructor": "Fatima Karam",
+    "duration": "30 heures",
+    "level": "Avancé"
+  },
+  {
+    "title": "HTML5 et Sémantique Web",
+    "description": "Maîtrisez HTML5 et créez des pages web accessibles et bien structurées. SEO et bonnes pratiques.",
+    "instructor": "Julie Perrin",
+    "duration": "8 heures",
+    "level": "Débutant"
+  }
+]
